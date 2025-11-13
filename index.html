@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Mi web site</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="Pie.css" />
+  </head>
+  <body>
+    <!-- esta es la seccion de logos y menu-->
+    <nav class="topheader">
+      <a href="" class="logo">
+        <img heigth="200" width="200" src="IMG/m_logo_sp.png" alt="" />
+      </a>
+
+      <ul class="Menu-Horizontal">
+        <li><a href="">Productos</a></li>
+        <li>
+          <a href="">Servicios</a>
+          <ul class="Menu-Vertical">
+            <li><a href="">Pago servicios</a></li>
+            <li><a href="">Pago Impuestos</a></li>
+            <li><a href="">Transferencias</a></li>
+            <li><a href="">Finacieros</a></li>
+          </ul>
+        </li>
+        <li><a href="">Vida Saludable</a></li>
+        <li><a href="">Contactanos</a></li>
+      </ul>
+    </nav>
+    <!--seccion de productos-->
+  <section class="seccion-productos">
+    <div class="div-gral-prod">
+      <div class="div-prod-texto">
+        <h2> Seccion Productos </h2>
+        <p>El cuidado de la salud es una inversión en el bienestar integral, que incluye aspectos físicos y mentales para vivir una vida más larga y plena. Para lograrlo, es fundamental adoptar hábitos como una alimentación equilibrada, ejercicio regular, higiene adecuada y descanso suficiente.
+        </p>
+        
+        <p>Además, es clave prestar atención a la salud mental, manejar el estrés y buscar apoyo cuando sea necesario, ya que el autocuidado es una forma de amor propio que repercute positivamente en nuestras relaciones y en nuestra capacidad para afrontar los desafíos diarios. 
+          Componentes clave del cuidado de la salud
+        </p>
+      </div>
+
+      <div class="div-prod-imagen">
+        <img heigth="200" width="200" src="IMG\WhatsApp Image 2025-10-30 at 10.37.21 AM.jpeg" alt="" />
+        <img heigth="200" width="200" src="IMG\WhatsApp Image 2025-10-30 at 10.37.23 AM.jpeg" alt="" />
+
+      </div>
+
+  </section>
+
+  <!--seccion de vida-->
+  <section class="seccion-vida-saludable">
+    <div class="div-gral-vida">
+      <div class="div-vida-texto">
+        <h2> Seccion vida </h2>
+        <p>Alimentación: Opta por una dieta balanceada rica en frutas, verduras y proteínas vegetales. Evita el exceso de alimentos procesados, grasos y el consumo excesivo de alcohol y tabaco.
+          Ejercicio: La actividad física regular es esencial para mantener la salud física y mental. Dedica al menos 30 minutos al día para mejorar el sueño, la autoestima y controlar el estado de ánimo.
+          Higiene: Los buenos hábitos de higiene, como lavarse las manos frecuentemente, bañarse a diario y mantener limpios los alimentos y el hogar, son cruciales para prevenir enfermedades causadas por gérmenes y virus.
+        </p>
+        
+        <p>Descanso: Asegura dormir las horas necesarias para mantener un buen funcionamiento físico y mental. Crear un ambiente de sueño adecuado, libre de ruidos y luces excesivas, es fundamental para un descanso reparador.
+          Salud mental: El bienestar emocional y psicológico es tan importante como el físico. Practicar actividades placenteras, gestionar el estrés y buscar apoyo profesional cuando sea necesario son pilares para mantener el equilibrio mental.
+          Prevención: Realiza chequeos médicos periódicos y sigue las indicaciones de los profesionales de la salud. Adoptar estas medidas preventivas te ayudará a vivir más tiempo y a tener una mejor calidad de vida.
+        </p>
+      </div>
+
+      <div class="div-vida-video">
+        <iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/BVxtPemwvXs?si=ilqfnZr_wgZUZK5S" 
+        title="YouTube video player" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+        referrerpolicy="strict-origin-when-cross-origin" 
+        allowfullscreen>
+      </iframe>
+
+      </div>
+
+  </section>
+  
+  <section class="seccion-formulario">
+    <div class="div-cont-formulario">
+      <h2>Formulacio de Consultas</h2>
+      <p>Complete todos los campos</p>
+      <form class="formulario-cliente">
+        <!--Imput/label-->
+        <div class="campo">
+          <label for="nombre">Nombres Completos:</label>
+          <input type="text" id="nombre" name="nombre" placeholder="ingrese sus nombres"/>
+        </div>
+
+        <!--menu desplegable-->
+        <div class="campo">
+          <label for="nombre">Pais:</label>
+          <select id="pais" name="pais">
+            <option value="">Seleccione un pais</option> 
+            <option value="peru">Peru</option> 
+            <option value="brazil">Brazil</option> 
+            <option value="colombia">Colombia</option> 
+            <option value="ecuador">Ecuador</option> 
+          </select>
+        </div>
+
+        <!--chekbox-->
+        <div class="campo">
+          <label>Intereses:</label>
+          <ul class="lista-checkbox">
+            <li>
+              <label><input type="checkbox" name="intereses" value="tecnologia">Tecnologia</label>
+            </li>
+            <li>
+              <label><input type="checkbox" name="intereses" value="finanzas">Finanzas</label>
+            </li>
+            <li>
+              <label><input type="checkbox" name="intereses" value="ambiente">Ambiente</label>
+            </li>
+            <li>
+              <label><input type="checkbox" name="intereses" value="deporte">Deporte</label>
+            </li>
+          </ul>
+        </div>
+
+        <!--radio-->
+        <div class="campo">
+          <label>Sexo:</label>
+          <ul class="lista-radio">
+            <li>
+              <label><input type="radio" name="sexo" value="masculino">Masculino</label>
+            </li>
+            <li>
+              <label><input type="radio" name="sexo" value="femenino">Femenino</label>
+            </li>
+          </ul>
+        </div>
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+   <!-- PIE DE PAGINA -->
+
+   <section id="footer">
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Logo y nombre de sitio -->
+        <div class="footer-brand">
+          <img
+            src="IMG/m_logo_sp.png"
+            alt="Logo"
+            class="footer-logo"
+          />
+          <p>MedlinePlus</p>
+          <small>@ 2025 Todos los derechos reservados</small>
+        </div>
+
+        <!-- Enlaces legales -->
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <a href="/Documentos/3.politica-privacidad.pdf"
+            >Politica de Privacidad</a
+          >
+          <!-- Dentro de href llama a un documento pdf con la poltica-->
+          <a href="#">Terminos y Condiciones</a>
+          <!-- Dentro de href llama a un documento pdf con los terminos y condiciones-->
+          <a href="/Documentos/LeyProteccionDatos.pdf">Proteccion de Datos</a>
+        </div>
+
+        <!-- Redes sociales con íconos personalizados -->
+        <div class="footer-social">
+          <h4>Siguenos</h4>
+          <a href="#"
+            ><img
+              src="https://cdn-icons-png.flaticon.com/512/145/145802.png"
+              alt="Facebook"
+              class="social-icon"
+          /></a>
+          <a href="#"
+            ><img
+              src="https://cdn-icons-png.flaticon.com/512/145/145812.png"
+              alt="Instagram"
+              class="social-icon"
+          /></a>
+          <a href="#"
+            ><img
+              src="https://cdn-icons-png.flaticon.com/512/145/145807.png"
+              alt="LinkedIn"
+              class="social-icon"
+          /></a>
+          <a href="#"
+            ><img
+              src="https://cdn-icons-png.flaticon.com/512/145/145806.png"
+              alt="Twitter"
+              class="social-icon"
+          /></a>
+        </div>
+      </div>
+    </footer>
+  </section>
+
+  </body>
+</html>

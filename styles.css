@@ -1,0 +1,164 @@
+/* mwenu */
+.topheader {
+  position: fixed;
+  background-color: greenyellow;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.25rem;
+}
+.Menu-Horizontal {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+}
+.Menu-Horizontal li a {
+  display: block;
+  text-decoration: none;
+}
+.Menu-Horizontal li a:hover {
+  color: red;
+}
+.Menu-Vertical {
+  padding: 0;
+  position: absolute;
+  display: none;
+  list-style: none;
+  width: 11.25rem;
+  background-color: gainsboro;
+}
+
+.Menu-Horizontal li:hover .Menu-Vertical {
+  display: block;
+}
+
+.Menu-Vertical li a {
+  padding: 0.938rem 0.938rem 0.938rem 1.25rem;
+}
+/* productos */
+.seccion-productos {
+  padding: 3.75rem 1.25rem;
+  background-color: azure;
+}
+.div-gral-prod {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 75rem;
+  margin: 0 auto;
+  gap: 3rem;
+}
+.div-prod-texto {
+  flex: 1px;
+}
+.div-prod-texto h2 {
+  color: blue;
+  margin-bottom: 0.938rem;
+  text-align: justify;
+}
+.div-prod-texto p {
+  color: darkseagreen;
+  line-height: 1.5;
+}
+.div-prod-imagen {
+  flex: 1;
+}
+.div-prod-imagen img {
+  width: 100%;
+  max-width: 600px;
+}
+/* vida */
+.seccion-vida-saludable {
+  padding: 3.75rem 1.25rem;
+  background-color: azure;
+}
+.div-gral-vida {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 75rem;
+  margin: 0 auto;
+  gap: 3rem;
+}
+.div-vida-texto {
+  flex: 1;
+}
+.div-vida-texto h2 {
+  text-align: justify;
+  color: blue;
+  margin-bottom: 0.938rem;
+}
+.div-vida-texto p {
+  color: darkseagreen;
+  line-height: 1.5;
+}
+.div-vida-video {
+  flex: 1;
+}
+.div-vida-video iframe {
+  width: 100%;
+  max-width: 37.5rem;
+}
+/* formulario de consultas */
+.seccion-formulario {
+  background-color: rgb(142, 222, 233);
+  padding: 2.5rem;
+  border: 0.188rem;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2.5rem;
+}
+.div-cont-formulario {
+  background-color: rgb(235, 236, 174);
+  padding: 1.875rem;
+  border: 0.125 solid rgb(206, 238, 118);
+  border-radius: 0.625rem;
+  width: 100%;
+  max-width: 31.25rem;
+}
+.campo {
+  border: 0.063rem;
+  padding: 0.938rem;
+  margin-bottom: 0.938rem;
+  border-radius: 0.5rem;
+  background-color: rgb(192, 225, 238);
+}
+.formulario-cliente {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: rgb(180, 59, 59);
+}
+/* input y select */
+input [type="text"],
+select {
+  width: 100%;
+  padding: 0.625rem;
+  border: 0.063rem solid rgb(103, 216, 178);
+  border-radius: 0.313rem;
+}
+.lista-checkbox,
+.lista-radio {
+  list-style: none;
+  padding: 0.625rem;
+  margin: 0;
+  border: 0.063rem;
+  background-color: rgba(137, 212, 231, 0.74);
+  border-radius: 0.313rem;
+}
+
+.lista-checkbox,
+.lista-radio {
+  margin-right: 0.625rem;
+}
+
+button {
+  background-color: orange;
+  color: black;
+  border: 0.063rem solid red;
+  padding: 0.625rem 1.25rem;
+  border-radius: 0.313rem;
+  cursor: pointer;
+}
